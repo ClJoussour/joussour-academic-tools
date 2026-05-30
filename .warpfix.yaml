@@ -1,0 +1,21 @@
+# .warpfix.yaml for Antigravity Academic & Shamela Tools
+review:
+  profile: assertive
+  auto_review: true
+  path_instructions:
+    - glob: "*.py"
+      instruction: "Ensure SQLite/text-file operations are optimized and handle encoding exceptions (especially for Arabic text)"
+  ignore_paths:
+    - "**/temp_*"
+
+repair:
+  auto_fix: true
+  min_confidence: 60
+
+analysis:
+  dead_code: true
+  security_scan: true
+  predictive_ci: true
+
+chat:
+  enabled: true

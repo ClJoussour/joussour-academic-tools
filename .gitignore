@@ -1,0 +1,12 @@
+# Ignore all subdirectories to only track root files
+/*/
+
+# Ignore secrets and large temporary files
+.env
+.env.*
+*.log
+*.png
+*.webp
+*.jpg
+*.pdf
+*.txt
